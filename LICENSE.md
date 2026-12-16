@@ -1,13 +1,14 @@
-* This file is part of Natron <https://natrongithub.github.io/>,
+* This file is part of OpenNucleon <https://opennucleon.github.io/>,
+* (C) 2026 The OpenNucleon developers
 * (C) 2018-2022 The Natron developers
 * (C) 2013-2018 INRIA and Alexandre Gauthier-Foichat
 *
-* Natron is free software: you can redistribute it and/or modify
+* Nucleon is free software: you can redistribute it and/or modify
 * it under the terms of the GNU General Public License as published by
 * the Free Software Foundation; either version 2 of the License, or
 * (at your option) any later version.
 *
-* Natron is distributed in the hope that it will be useful,
+* Nucleon is distributed in the hope that it will be useful,
 * but WITHOUT ANY WARRANTY; without even the implied warranty of
 * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 * GNU General Public License for more details.
